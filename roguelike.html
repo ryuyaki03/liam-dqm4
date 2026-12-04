@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【DQM4】真モンスターマスターへの道 戦績メモ｜自己ベストと相性のいいモンスターを記録｜DQM4 はじめてガイド</title>
+<meta name="description" content="ローグライクモードの挑戦を記録して、自己ベスト・よく負ける相手・相性のいいモンスターを集計します。">
+<link rel="canonical" href="https://liam-dqm4.com/roguelike.html">
+<meta property="og:url" content="https://liam-dqm4.com/roguelike.html">
+<meta property="og:title" content="【DQM4】真モンスターマスターへの道 戦績メモ｜自己ベストと相性のいいモンスターを記録｜DQM4 はじめてガイド">
+<meta property="og:description" content="ローグライクモードの挑戦を記録して、自己ベスト・よく負ける相手・相性のいいモンスターを集計します。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DQM4 はじめてガイド">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1c13">
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+<script src="assets/roguelike.js" defer></script>
+<!-- ▼ Google AdSense：審査用のコードはこの下に貼る（全ページ共通） -->
+<!-- ▲ ここまで -->
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="2"/><path d="M5.6 16c.6-1.5 1.6-2.3 2.9-2.3s2.3.8 2.9 2.3M14 10h4.5M14 13.5h3"/></symbol><symbol id="i-swords" viewBox="0 0 24 24"><path d="M4 4l8.5 8.5M20 4l-8.5 8.5M7.5 13.5l3 3M16.5 13.5l-3 3M5.5 18.5l2-2M18.5 18.5l-2-2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="m7.8 8.2 1.4 1.4 2.6-2.8M14 8.5h2.8M7.8 14.2l1.4 1.4 2.6-2.8M14 14.5h2.8"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 7.5 12 3.5l8.5 4v9L12 20.5l-8.5-4z"/><path d="M3.5 7.5 12 11.5l8.5-4M12 11.5v9"/></symbol><symbol id="i-sign" viewBox="0 0 24 24"><path d="M12 3v18M8.5 21h7"/><path d="M12 5h6.5l2 2-2 2H12zM12 11H5.5l-2 2 2 2H12z"/></symbol><symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.7 0 6.5 5.3 6.5 9.6a6.5 6.5 0 0 1-13 0C5.5 8.3 8.3 3 12 3z"/><path d="m8.2 12.6 2-1.7 1.9 1.7 1.9-1.7 1.9 1.5"/></symbol><symbol id="i-friend" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.4 14.6c1.8.6 2.9 2.2 3.2 4.6"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 19 5.7v5.6c0 4.6-3 8.1-7 9.7-4-1.6-7-5.1-7-9.7V5.7z"/><path d="M12 7.5v9M8.5 11h7"/></symbol><symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 21v-9.5M12 13.5 7.5 9M12 15.5l4.5-4.5M7.5 9 5 8M7.5 9V6M16.5 11l2.5-1.5M16.5 11V8M6.5 21h11"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/><path d="m4 4 16 16"/></symbol><symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1.1.9-1.1 1.6v.4M12 17h.01"/></symbol><symbol id="i-family" viewBox="0 0 24 24"><rect x="3" y="3.5" width="6" height="4.5" rx="1"/><rect x="15" y="3.5" width="6" height="4.5" rx="1"/><rect x="9" y="16" width="6" height="4.5" rx="1"/><path d="M6 8v3.5h12V8M12 11.5V16"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7.5 4h9v4.5a4.5 4.5 0 0 1-9 0z"/><path d="M7.5 6H4.8a2.6 2.6 0 0 0 2.9 3.6M16.5 6h2.7a2.6 2.6 0 0 1-2.9 3.6M12 13v3.5M8.5 20.5h7M9.5 16.5h5v4h-5z"/></symbol></svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="px-nav-home" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="7" y="2" width="2" height="1" fill="#e8b84b"/><rect x="5" y="3" width="6" height="1" fill="#e8b84b"/><rect x="3" y="4" width="10" height="2" fill="#c48b1c"/><rect x="2" y="6" width="12" height="1" fill="#c48b1c"/><rect x="4" y="7" width="8" height="6" fill="#f4efe3"/><rect x="7" y="9" width="2" height="4" fill="#6e452a"/></symbol><symbol id="px-nav-book" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="2" y="3" width="12" height="10" fill="#6e452a"/><rect x="3" y="4" width="4" height="8" fill="#f4efe3"/><rect x="9" y="4" width="4" height="8" fill="#f4efe3"/><rect x="7" y="4" width="2" height="8" fill="#c48b1c"/><rect x="4" y="6" width="2" height="1" fill="#8a5a3b"/><rect x="10" y="6" width="2" height="1" fill="#8a5a3b"/><rect x="4" y="8" width="2" height="1" fill="#8a5a3b"/><rect x="10" y="8" width="2" height="1" fill="#8a5a3b"/></symbol><symbol id="px-nav-tool" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="2" y="2" width="11" height="1" fill="#3d372e"/><rect x="2" y="3" width="1" height="1" fill="#3d372e"/><rect x="3" y="3" width="9" height="1" fill="#d9d2c3"/><rect x="12" y="3" width="1" height="1" fill="#3d372e"/><rect x="2" y="4" width="1" height="1" fill="#3d372e"/><rect x="3" y="4" width="9" height="1" fill="#a39a8a"/><rect x="12" y="4" width="1" height="1" fill="#3d372e"/><rect x="2" y="5" width="1" height="1" fill="#3d372e"/><rect x="3" y="5" width="9" height="1" fill="#7c7364"/><rect x="12" y="5" width="1" height="1" fill="#3d372e"/><rect x="2" y="6" width="5" height="1" fill="#3d372e"/><rect x="7" y="6" width="2" height="1" fill="#c48b1c"/><rect x="9" y="6" width="4" height="1" fill="#3d372e"/><rect x="6" y="7" width="1" height="1" fill="#3d372e"/><rect x="7" y="7" width="2" height="1" fill="#c48b1c"/><rect x="9" y="7" width="1" height="1" fill="#3d372e"/><rect x="6" y="8" width="1" height="1" fill="#3d372e"/><rect x="7" y="8" width="1" height="1" fill="#c48b1c"/><rect x="8" y="8" width="1" height="1" fill="#8a5e08"/><rect x="9" y="8" width="1" height="1" fill="#3d372e"/><rect x="6" y="9" width="1" height="1" fill="#3d372e"/><rect x="7" y="9" width="1" height="1" fill="#c48b1c"/><rect x="8" y="9" width="1" height="1" fill="#8a5e08"/><rect x="9" y="9" width="1" height="1" fill="#3d372e"/><rect x="6" y="10" width="1" height="1" fill="#3d372e"/><rect x="7" y="10" width="1" height="1" fill="#c48b1c"/><rect x="8" y="10" width="1" height="1" fill="#8a5e08"/><rect x="9" y="10" width="1" height="1" fill="#3d372e"/><rect x="6" y="11" width="1" height="1" fill="#3d372e"/><rect x="7" y="11" width="1" height="1" fill="#c48b1c"/><rect x="8" y="11" width="1" height="1" fill="#8a5e08"/><rect x="9" y="11" width="1" height="1" fill="#3d372e"/><rect x="6" y="12" width="1" height="1" fill="#3d372e"/><rect x="7" y="12" width="1" height="1" fill="#c48b1c"/><rect x="8" y="12" width="1" height="1" fill="#8a5e08"/><rect x="9" y="12" width="1" height="1" fill="#3d372e"/><rect x="6" y="13" width="1" height="1" fill="#3d372e"/><rect x="7" y="13" width="2" height="1" fill="#c48b1c"/><rect x="9" y="13" width="1" height="1" fill="#3d372e"/><rect x="6" y="14" width="4" height="1" fill="#3d372e"/></symbol><symbol id="px-eye" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="1" y="1" width="2" height="1" fill="#e8b84b"/><rect x="1" y="2" width="3" height="1" fill="#e8b84b"/><rect x="2" y="3" width="3" height="1" fill="#e8b84b"/><rect x="6" y="3" width="5" height="1" fill="#f4efe3"/><rect x="3" y="4" width="3" height="1" fill="#e8b84b"/><rect x="6" y="4" width="7" height="1" fill="#f4efe3"/><rect x="2" y="5" width="2" height="1" fill="#f4efe3"/><rect x="4" y="5" width="3" height="1" fill="#e8b84b"/><rect x="7" y="5" width="7" height="1" fill="#f4efe3"/><rect x="1" y="6" width="4" height="1" fill="#f4efe3"/><rect x="5" y="6" width="3" height="1" fill="#e8b84b"/><rect x="8" y="6" width="2" height="1" fill="#2b6385"/><rect x="10" y="6" width="5" height="1" fill="#f4efe3"/><rect x="0" y="7" width="5" height="1" fill="#f4efe3"/><rect x="5" y="7" width="1" height="1" fill="#2b6385"/><rect x="6" y="7" width="3" height="1" fill="#e8b84b"/><rect x="9" y="7" width="1" height="1" fill="#14261b"/><rect x="10" y="7" width="1" height="1" fill="#2b6385"/><rect x="11" y="7" width="5" height="1" fill="#f4efe3"/><rect x="1" y="8" width="4" height="1" fill="#f4efe3"/><rect x="5" y="8" width="2" height="1" fill="#2b6385"/><rect x="7" y="8" width="3" height="1" fill="#e8b84b"/><rect x="10" y="8" width="1" height="1" fill="#2b6385"/><rect x="11" y="8" width="4" height="1" fill="#f4efe3"/><rect x="2" y="9" width="4" height="1" fill="#f4efe3"/><rect x="6" y="9" width="2" height="1" fill="#2b6385"/><rect x="8" y="9" width="3" height="1" fill="#e8b84b"/><rect x="11" y="9" width="3" height="1" fill="#f4efe3"/><rect x="3" y="10" width="6" height="1" fill="#f4efe3"/><rect x="9" y="10" width="3" height="1" fill="#e8b84b"/><rect x="12" y="10" width="1" height="1" fill="#f4efe3"/><rect x="5" y="11" width="5" height="1" fill="#f4efe3"/><rect x="10" y="11" width="3" height="1" fill="#e8b84b"/><rect x="11" y="12" width="3" height="1" fill="#e8b84b"/><rect x="12" y="13" width="2" height="1" fill="#e8b84b"/></symbol></svg>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 27.5 6.5v8.6c0 7-4.7 12.1-11.5 14.4C9.2 27.2 4.5 22.1 4.5 15.1V6.5Z" fill="#f4efe3" stroke="#c48b1c" stroke-width="2"/><path d="M16 23.5V14" stroke="#6e452a" stroke-width="2.4" stroke-linecap="round"/><path d="M16 15c0-4.4 3-7.4 7.6-7.4 0 4.8-3 7.8-7.6 7.4z" fill="#2e6b42"/><path d="M16 18c0-3.6-2.6-6.2-6.6-6.2 0 4 2.6 6.4 6.6 6.2z" fill="#5d9468"/></svg><span>DQM4 はじめてガイド<small>個人攻略メモ（非公式）</small></span></a>
+    <nav class="global-nav" aria-label="メインメニュー"><ul><li class="nav-home"><a href="index.html">トップ</a></li><li><a href="hajimeru-mae.html">買う前に</a></li><li><a href="haigou.html">配合</a></li><li><a href="scout.html">スカウト</a></li><li><a href="battle.html">バトル</a></li><li><a href="tools.html">ツール</a></li></ul></nav>
+    <button type="button" class="spoiler-pill" id="spoiler-pill" data-open-spoiler aria-haspopup="dialog">
+      <span class="sp-dot" aria-hidden="true"></span><span id="spoiler-pill-text">ネタバレ：オフ</span>
+    </button>
+  </div>
+</header>
+<div id="spoiler-banner" class="spoiler-banner" hidden></div>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="index.html">トップ</a></li><li><a href="tools.html">便利ツール</a></li><li>ローグライク戦績</li></ol></nav>
+<article class="article">
+<p class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg>便利ツール</p>
+<h1>真モンスターマスターへの道 戦績メモ</h1>
+<p class="subtitle">自己ベスト・よく負ける相手・相性のいいモンスターを記録</p>
+<p class="meta">最終更新：<time datetime="2026-12-04">2026年12月4日</time></p>
+
+<p class="lead">「真モンスターマスターへの道」は、挑戦するたびに使えるモンスターも相手も変わるローグライクモード。だからこそ、攻略記事より<strong class="mark">自分の記録</strong>が役に立ちます。終わるたびにメモしておくと、自己ベストの伸びや、よく負ける相手、使ったときに勝ち進めたモンスターが見えてきます。</p>
+
+<div class="box note"><span class="box-title">このモードについて</span>
+<p>真モンスターマスターへの道は、<strong>物語を進めると闘技場に追加される</strong>ようです。くわしい時期は、まだはっきりしていません。</p></div>
+<!-- TODO(運営者)：遊べるようになった時期がわかったら、この囲みと battle.html の「遊べる時期」を書きかえる -->
+
+<noscript><p class="box caution"><span class="box-title">JavaScriptがオフです</span>このツールはJavaScriptを使っています。ブラウザの設定でオンにしてください。</p></noscript>
+
+<div class="tool" id="rogue">
+  <p class="tool-warn" id="rl-storage" hidden>このブラウザでは記録を保存できません（プライベートモードなど）。ページを閉じると記録は消えます。</p>
+
+  <p class="tool-heading">あなたの成績</p>
+  <div class="stat-grid">
+    <div class="stat best"><span class="stat-num" id="st-best">-</span><span class="stat-label">自己ベスト</span></div>
+    <div class="stat"><span class="stat-num" id="st-count">0</span><span class="stat-label">挑戦した回数</span></div>
+    <div class="stat"><span class="stat-num" id="st-avg">-</span><span class="stat-label">平均の連勝数</span></div>
+    <div class="stat"><span class="stat-num" id="st-clear">0</span><span class="stat-label">勝ち抜いた回数</span></div>
+  </div>
+  <div class="badges" id="rl-badges"></div>
+  <div class="btn-row">
+    <button type="button" class="btn primary" id="rl-image">自己ベストを画像にしてシェア</button>
+  </div>
+
+  <div class="tool-section">
+    <p class="tool-heading">挑戦を記録する</p>
+    <form id="rl-form" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label for="rl-wins">何連勝した？</label>
+          <input type="number" id="rl-wins" min="0" max="50" step="1" inputmode="numeric" required placeholder="0〜50">
+        </div>
+        <div class="field">
+          <label for="rl-end">どう終わった？</label>
+          <select id="rl-end">
+            <option value="wipe">全滅した</option>
+            <option value="retire">リタイア</option>
+            <option value="turns">50ターンたった</option>
+            <option value="clear">50勝で勝ち抜き！</option>
+          </select>
+        </div>
+      </div>
+      <details id="rl-more-fields">
+        <summary>くわしく記録する（相手・パーティ・日付・メモ）</summary>
+        <div class="field">
+          <label for="rl-lost">負けた相手の名前</label>
+          <input type="text" id="rl-lost" maxlength="40" placeholder="例：対戦相手の名前" autocomplete="off">
+          <div class="chips" id="rl-lost-chips"></div>
+        </div>
+        <div class="field">
+          <label for="rl-party">最後のパーティ（「、」で区切る）</label>
+          <input type="text" id="rl-party" maxlength="160" placeholder="例：ドラゴスライム、ホイミスライム" autocomplete="off">
+          <div class="chips" id="rl-party-chips"></div>
+        </div>
+        <div class="field">
+          <label for="rl-date">日付</label>
+          <input type="date" id="rl-date">
+        </div>
+        <div class="field">
+          <label for="rl-memo">メモ（負けた理由・気づいたこと）</label>
+          <input type="text" id="rl-memo" maxlength="200" placeholder="例：全体回復がなくて押し切られた" autocomplete="off">
+        </div>
+      </details>
+      <p class="tool-warn" id="rl-error" hidden></p>
+      <div class="btn-row"><button type="submit" class="btn primary">記録する</button></div>
+      <p class="tool-note" id="rl-msg" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <div class="tool-section">
+    <p class="tool-heading">最近の挑戦（最大20回）</p>
+    <div class="chart-wrap" id="rl-chart-wrap"></div>
+  </div>
+
+  <div class="tool-section rank-grid">
+    <div class="rank-box">
+      <p class="tool-heading">よく負ける相手</p>
+      <div id="rl-lostrank"></div>
+    </div>
+    <div class="rank-box">
+      <p class="tool-heading">相性のいいモンスター</p>
+      <div id="rl-goodrank"></div>
+    </div>
+  </div>
+
+  <div class="tool-section">
+    <div class="list-head">
+      <p class="tool-heading">記録の一覧</p>
+      <button type="button" class="btn small ghost" id="rl-delmode" aria-pressed="false">記録を消す</button>
+    </div>
+    <ul class="run-list" id="rl-list"></ul>
+    <div class="btn-row"><button type="button" class="btn small" id="rl-more" hidden>もっと見る</button></div>
+  </div>
+
+  <details>
+    <summary>データのバックアップ・引っ越し</summary>
+    <p class="tool-note">機種変更のときなどは、下の文字をまるごとコピーしてメモ帳などに保存し、新しいスマホでこのページを開いて「読み込む」に貼り付けてください。</p>
+    <div class="field">
+      <label for="rl-export">いまのデータ</label>
+      <textarea id="rl-export" rows="3" readonly></textarea>
+    </div>
+    <button type="button" class="btn small" id="rl-copy">コピーする</button>
+    <div class="field" style="margin-top:12px">
+      <label for="rl-import">読み込む（いまのデータは置きかわります）</label>
+      <textarea id="rl-import" rows="3" placeholder="ここにバックアップした文字を貼り付け"></textarea>
+    </div>
+    <button type="button" class="btn small" id="rl-import-btn">読み込む</button>
+    <p class="tool-note" id="rl-import-msg" aria-live="polite"></p>
+  </details>
+
+  <p class="tool-note">記録は、このブラウザの中に保存されます。サーバーには送られません。</p>
+</div>
+
+<div class="ad-slot" data-ad="tool-after"></div>
+
+<h2 id="tsukaikata">使い方</h2>
+<ol>
+<li>挑戦が終わったら、<strong>何連勝したか</strong>と<strong>どう終わったか</strong>を入れて「記録する」</li>
+<li>余裕があれば「くわしく記録する」を開いて、<strong>負けた相手</strong>と<strong>最後のパーティ</strong>も入れる。2回目からは、前に入れた名前をタップするだけで入る</li>
+<li>自己ベストや平均、グラフは自動で更新されます</li>
+</ol>
+<p>記録が増えるほど、「よく負ける相手」と「相性のいいモンスター」が当てになってきます。相性のいいモンスターは、<strong>2回以上使ったモンスター</strong>について、使ったときの平均の連勝数が高い順に並べています。</p>
+<p>挑戦のたびに開くなら、スマホのブラウザのメニューから<strong>「ホーム画面に追加」</strong>しておくと、1タップで開けて便利です。</p>
+
+<h2 id="rule">真モンスターマスターへの道のルール</h2>
+<div class="table-scroll narrow"><table>
+<tbody>
+<tr><th>形式</th><td>全50試合の勝ち抜き戦</td></tr>
+<tr><th>使う仲間</th><td>ワルぼうが用意したモンスターから選ぶ。顔ぶれは挑戦のたびに変わる</td></tr>
+<tr><th>勝ち</th><td>相手のモンスターを全滅させる</td></tr>
+<tr><th>負け</th><td>こちらが全滅する／リタイアする／50ターンたつ</td></tr>
+<tr><th>試合の合間</th><td>配合や育成ショップが使える。直前に倒した相手のモンスターとも配合できる</td></tr>
+<tr><th>連れていける数</th><td>パーティ4体とスタンバイ4体の、合わせて8体まで</td></tr>
+<tr><th>中断</th><td>「一時中断」して、あとで続きから再開できる</td></tr>
+<tr><th>持ち出し</th><td>ここで仲間にしたモンスターやアイテムは、ふだんの冒険には持ち出せない</td></tr>
+</tbody>
+</table></div>
+
+<div class="box point" data-stage="7"><span class="box-title">連勝したときの初回報酬</span>
+<p>10連勝ではじめて「ローズバトラー」、20連勝ではじめて「ワルぼう」がもらえるようです。成績の「10連勝」「20連勝」のバッジが目安になります。</p></div>
+
+<h2 id="faq">よくある質問</h2>
+<h3 id="faq-save">記録はどこに保存されるの？</h3>
+<p>使っているブラウザの中だけです。サーバーには送られません。ブラウザのデータを消すと記録も消えるので、大事な記録は「データのバックアップ・引っ越し」から控えておくと安心です。</p>
+<h3 id="faq-x">自己ベストをXにのせるには？</h3>
+<p>「自己ベストを画像にしてシェア」を押して、出てきた画像を保存。そのあと「Xに投稿」を押して、保存した画像を添付してください。</p>
+
+<p>バトル全体のしくみは<a href="battle.html">バトルの基本と共闘バトル</a>に書いています。</p>
+
+<section class="sources">
+<h2 id="sources">参考にした情報</h2>
+<ul>
+<li><a href="https://www.4gamer.net/games/010/G101055/20261006046/" rel="noopener" target="_blank">4Gamer.net：オンライン共闘やランクマッチ、闘技場の詳細を公開（2026年10月）</a></li>
+<li><a href="https://gamewith.jp/monsters4/583015" rel="noopener" target="_blank">GameWith：真モンスターマスターへの道の解放条件と報酬</a></li>
+<li><a href="https://saiganak.com/en/news/dragonquest-monsters4-trailer-sep2026-announcement/amp/" rel="noopener" target="_blank">最新トレーラーとローグライクモードの発表まとめ（2026年9月）</a></li>
+</ul>
+</section>
+
+</article>
+<div class="ad-slot" data-ad="tool-bottom"></div>
+<section class="related"><h2>ほかのツール</h2><ul class="post-list"><li><a class="post" href="shindan.html"><svg class="ico" aria-hidden="true"><use href="#i-question"/></svg><span><span class="post-title">主人公診断：ビアンカ派？フローラ派？</span><span class="post-desc">6つの質問に答えると、仲間になりやすい系統とオーラの違いから、合いそうな主人公がわかります。</span></span></a></li><li><a class="post" href="yarukoto.html"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span><span class="post-title">いまやることリスト</span><span class="post-desc">ネタバレ防止で選んだ進み具合に合わせて、いまの地方でやっておくといいことをチェックリストで出します。自分のやることも足せます。</span></span></a></li><li><a class="post" href="planner.html"><svg class="ico" aria-hidden="true"><use href="#i-family"/></svg><span><span class="post-title">四体配合プランナー</span><span class="post-desc">祖父母4体→親2体→目標の家系図を作って、できたところにチェック。次にやることがわかります。</span></span></a></li><li><a class="post" href="meishi.html"><svg class="ico" aria-hidden="true"><use href="#i-card"/></svg><span><span class="post-title">マスター名刺メーカー</span><span class="post-desc">名前・主人公・進み具合・推しモンスターを入れると、RPGの窓のような名刺画像ができます。Xに貼れます。</span></span></a></li><li><a class="post" href="rankmatch.html"><svg class="ico" aria-hidden="true"><use href="#i-swords"/></svg><span><span class="post-title">ランクマッチ戦績メモ</span><span class="post-desc">ランクマッチの1戦ごとに勝ち負けと相手を記録して、勝率・パーティごとの成績・よく当たる相手を集計します。</span></span></a></li><li><a class="post" href="tools.html#spoiler"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg><span><span class="post-title">ネタバレ防止スイッチ</span><span class="post-desc">いまどこまで進んだかを選ぶと、その先の内容をサイト全体でぼかします。</span></span></a></li></ul></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <ul class="footer-links">
+      <li><a href="index.html">トップ</a></li>
+      <li><a href="tools.html">便利ツール</a></li>
+      <li><a href="about.html">運営者情報</a></li>
+      <li><a href="privacy.html">プライバシーポリシー・免責事項</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <p>個人で運営している非公式のファンサイトです。『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』に関する著作権・商標権は、株式会社スクウェア・エニックスをはじめとする各権利者に帰属します。</p>
+    <p>&copy; 2026 DQM4 はじめてガイド</p>
+  </div>
+</footer>
+<nav class="bottom-nav" aria-label="スマホ用メニュー">
+  <a href="index.html" class="bn-item"><svg class="px" aria-hidden="true"><use href="#px-nav-home"/></svg><span>トップ</span></a>
+  <a href="index.html#guide-menu" class="bn-item"><svg class="px" aria-hidden="true"><use href="#px-nav-book"/></svg><span>攻略</span></a>
+  <a href="tools.html" class="bn-item"><svg class="px" aria-hidden="true"><use href="#px-nav-tool"/></svg><span>ツール</span></a>
+  <button type="button" class="bn-item" id="bn-spoiler" data-open-spoiler aria-haspopup="dialog"><svg class="px" aria-hidden="true"><use href="#px-eye"/></svg><span id="bn-spoiler-text">ネタバレ</span></button>
+</nav>
+</body>
+</html>

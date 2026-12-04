@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【DQM4】配合のやり方と基本｜プラス値・特殊配合・四体配合をやさしく解説｜DQM4 はじめてガイド</title>
+<meta name="description" content="配合の条件、生まれるモンスターの決まり方、プラス値、特殊配合と四体配合、スキルの引き継ぎ。">
+<link rel="canonical" href="https://liam-dqm4.com/haigou.html">
+<meta property="og:url" content="https://liam-dqm4.com/haigou.html">
+<meta property="og:title" content="【DQM4】配合のやり方と基本｜プラス値・特殊配合・四体配合をやさしく解説｜DQM4 はじめてガイド">
+<meta property="og:description" content="配合の条件、生まれるモンスターの決まり方、プラス値、特殊配合と四体配合、スキルの引き継ぎ。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DQM4 はじめてガイド">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1c13">
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+<!-- ▼ Google AdSense：審査用のコードはこの下に貼る（全ページ共通） -->
+<!-- ▲ ここまで -->
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="2"/><path d="M5.6 16c.6-1.5 1.6-2.3 2.9-2.3s2.3.8 2.9 2.3M14 10h4.5M14 13.5h3"/></symbol><symbol id="i-swords" viewBox="0 0 24 24"><path d="M4 4l8.5 8.5M20 4l-8.5 8.5M7.5 13.5l3 3M16.5 13.5l-3 3M5.5 18.5l2-2M18.5 18.5l-2-2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="m7.8 8.2 1.4 1.4 2.6-2.8M14 8.5h2.8M7.8 14.2l1.4 1.4 2.6-2.8M14 14.5h2.8"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 7.5 12 3.5l8.5 4v9L12 20.5l-8.5-4z"/><path d="M3.5 7.5 12 11.5l8.5-4M12 11.5v9"/></symbol><symbol id="i-sign" viewBox="0 0 24 24"><path d="M12 3v18M8.5 21h7"/><path d="M12 5h6.5l2 2-2 2H12zM12 11H5.5l-2 2 2 2H12z"/></symbol><symbol id="i-egg" viewBox="0 0 24 24"><path d="M12 3c3.7 0 6.5 5.3 6.5 9.6a6.5 6.5 0 0 1-13 0C5.5 8.3 8.3 3 12 3z"/><path d="m8.2 12.6 2-1.7 1.9 1.7 1.9-1.7 1.9 1.5"/></symbol><symbol id="i-friend" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.4 14.6c1.8.6 2.9 2.2 3.2 4.6"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 19 5.7v5.6c0 4.6-3 8.1-7 9.7-4-1.6-7-5.1-7-9.7V5.7z"/><path d="M12 7.5v9M8.5 11h7"/></symbol><symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 21v-9.5M12 13.5 7.5 9M12 15.5l4.5-4.5M7.5 9 5 8M7.5 9V6M16.5 11l2.5-1.5M16.5 11V8M6.5 21h11"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/><path d="m4 4 16 16"/></symbol><symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1.1.9-1.1 1.6v.4M12 17h.01"/></symbol><symbol id="i-family" viewBox="0 0 24 24"><rect x="3" y="3.5" width="6" height="4.5" rx="1"/><rect x="15" y="3.5" width="6" height="4.5" rx="1"/><rect x="9" y="16" width="6" height="4.5" rx="1"/><path d="M6 8v3.5h12V8M12 11.5V16"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7.5 4h9v4.5a4.5 4.5 0 0 1-9 0z"/><path d="M7.5 6H4.8a2.6 2.6 0 0 0 2.9 3.6M16.5 6h2.7a2.6 2.6 0 0 1-2.9 3.6M12 13v3.5M8.5 20.5h7M9.5 16.5h5v4h-5z"/></symbol></svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="px-seed" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="8" y="2" width="1" height="1" fill="#2e6b42"/><rect x="7" y="3" width="2" height="1" fill="#2e6b42"/><rect x="6" y="4" width="4" height="1" fill="#4f2f1a"/><rect x="5" y="5" width="1" height="1" fill="#4f2f1a"/><rect x="10" y="5" width="1" height="1" fill="#4f2f1a"/><rect x="4" y="6" width="1" height="5" fill="#4f2f1a"/><rect x="11" y="6" width="1" height="5" fill="#4f2f1a"/><rect x="5" y="11" width="1" height="1" fill="#4f2f1a"/><rect x="10" y="11" width="1" height="1" fill="#4f2f1a"/><rect x="6" y="12" width="4" height="1" fill="#4f2f1a"/><rect x="6" y="5" width="4" height="7" fill="#8a5a3b"/><rect x="5" y="6" width="6" height="5" fill="#8a5a3b"/><rect x="6" y="6" width="2" height="1" fill="#b8845c"/><rect x="6" y="7" width="1" height="2" fill="#b8845c"/></symbol><symbol id="px-sprout" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="10" y="3" width="3" height="1" fill="#2e6b42"/><rect x="9" y="4" width="4" height="2" fill="#2e6b42"/><rect x="9" y="6" width="2" height="1" fill="#2e6b42"/><rect x="10" y="4" width="2" height="1" fill="#5d9468"/><rect x="3" y="5" width="3" height="1" fill="#2e6b42"/><rect x="2" y="6" width="5" height="2" fill="#2e6b42"/><rect x="4" y="8" width="3" height="1" fill="#2e6b42"/><rect x="3" y="6" width="2" height="1" fill="#5d9468"/><rect x="7" y="6" width="2" height="3" fill="#2e6b42"/><rect x="7" y="9" width="2" height="3" fill="#6e452a"/><rect x="4" y="12" width="8" height="1" fill="#6e452a"/><rect x="3" y="13" width="10" height="1" fill="#a4724b"/></symbol><symbol id="px-crown" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="7" y="3" width="2" height="2" fill="#c48b1c"/><rect x="6" y="5" width="4" height="2" fill="#c48b1c"/><rect x="2" y="4" width="1" height="3" fill="#c48b1c"/><rect x="3" y="5" width="1" height="2" fill="#c48b1c"/><rect x="4" y="6" width="1" height="1" fill="#c48b1c"/><rect x="13" y="4" width="1" height="3" fill="#c48b1c"/><rect x="12" y="5" width="1" height="2" fill="#c48b1c"/><rect x="11" y="6" width="1" height="1" fill="#c48b1c"/><rect x="2" y="7" width="12" height="5" fill="#c48b1c"/><rect x="7" y="4" width="1" height="3" fill="#f5d26b"/><rect x="3" y="6" width="1" height="2" fill="#f5d26b"/><rect x="12" y="6" width="1" height="2" fill="#f5d26b"/><rect x="7" y="8" width="2" height="2" fill="#2e6b42"/><rect x="2" y="10" width="12" height="1" fill="#8a5e08"/><rect x="2" y="12" width="12" height="1" fill="#6e452a"/></symbol><symbol id="px-egg" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="6" y="1" width="4" height="1" fill="#6e452a"/><rect x="5" y="2" width="1" height="1" fill="#6e452a"/><rect x="10" y="2" width="1" height="1" fill="#6e452a"/><rect x="4" y="3" width="1" height="1" fill="#6e452a"/><rect x="11" y="3" width="1" height="1" fill="#6e452a"/><rect x="3" y="4" width="1" height="2" fill="#6e452a"/><rect x="12" y="4" width="1" height="2" fill="#6e452a"/><rect x="2" y="6" width="1" height="6" fill="#6e452a"/><rect x="13" y="6" width="1" height="6" fill="#6e452a"/><rect x="3" y="12" width="1" height="1" fill="#6e452a"/><rect x="12" y="12" width="1" height="1" fill="#6e452a"/><rect x="4" y="13" width="1" height="1" fill="#6e452a"/><rect x="11" y="13" width="1" height="1" fill="#6e452a"/><rect x="5" y="14" width="6" height="1" fill="#6e452a"/><rect x="6" y="2" width="4" height="12" fill="#fffdf8"/><rect x="5" y="3" width="6" height="10" fill="#fffdf8"/><rect x="4" y="4" width="8" height="9" fill="#fffdf8"/><rect x="3" y="6" width="10" height="6" fill="#fffdf8"/><rect x="5" y="6" width="2" height="1" fill="#2e6b42"/><rect x="9" y="6" width="2" height="1" fill="#2e6b42"/><rect x="4" y="7" width="1" height="1" fill="#2e6b42"/><rect x="7" y="7" width="2" height="1" fill="#2e6b42"/><rect x="11" y="7" width="1" height="1" fill="#2e6b42"/><rect x="5" y="8" width="2" height="1" fill="#2e6b42"/><rect x="9" y="8" width="2" height="1" fill="#2e6b42"/><rect x="5" y="13" width="6" height="1" fill="#e7efe3"/><rect x="10" y="11" width="2" height="2" fill="#e7efe3"/></symbol><symbol id="px-sparkle" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="7" y="2" width="1" height="13" fill="#c48b1c"/><rect x="1" y="8" width="13" height="1" fill="#c48b1c"/><rect x="6" y="5" width="3" height="7" fill="#c48b1c"/><rect x="5" y="6" width="5" height="5" fill="#c48b1c"/><rect x="4" y="7" width="7" height="3" fill="#c48b1c"/><rect x="7" y="5" width="1" height="7" fill="#fae08c"/><rect x="4" y="8" width="7" height="1" fill="#fae08c"/><rect x="6" y="7" width="3" height="3" fill="#fae08c"/><rect x="12" y="2" width="1" height="3" fill="#c48b1c"/><rect x="11" y="3" width="3" height="1" fill="#c48b1c"/><rect x="12" y="3" width="1" height="1" fill="#fae08c"/><rect x="3" y="12" width="1" height="1" fill="#c48b1c"/></symbol><symbol id="px-plus" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="5" y="3" width="1" height="1" fill="#2e6b42"/><rect x="4" y="4" width="3" height="1" fill="#2e6b42"/><rect x="3" y="5" width="5" height="1" fill="#2e6b42"/><rect x="2" y="6" width="7" height="1" fill="#2e6b42"/><rect x="4" y="7" width="3" height="6" fill="#2e6b42"/><rect x="5" y="4" width="1" height="8" fill="#5d9468"/><rect x="11" y="3" width="1" height="5" fill="#c48b1c"/><rect x="9" y="5" width="5" height="1" fill="#c48b1c"/></symbol><symbol id="px-scroll" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="3" y="3" width="10" height="10" fill="#8a5a3b"/><rect x="4" y="3" width="8" height="10" fill="#fffdf8"/><rect x="2" y="1" width="12" height="2" fill="#6e452a"/><rect x="3" y="1" width="10" height="1" fill="#a4724b"/><rect x="2" y="13" width="12" height="2" fill="#6e452a"/><rect x="3" y="13" width="10" height="1" fill="#a4724b"/><rect x="1" y="1" width="1" height="2" fill="#c48b1c"/><rect x="14" y="1" width="1" height="2" fill="#c48b1c"/><rect x="1" y="13" width="1" height="2" fill="#c48b1c"/><rect x="14" y="13" width="1" height="2" fill="#c48b1c"/><rect x="5" y="5" width="6" height="1" fill="#a4724b"/><rect x="5" y="7" width="6" height="1" fill="#a4724b"/><rect x="5" y="9" width="6" height="1" fill="#a4724b"/><rect x="5" y="11" width="3" height="1" fill="#2e6b42"/></symbol><symbol id="px-nav-home" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="7" y="2" width="2" height="1" fill="#e8b84b"/><rect x="5" y="3" width="6" height="1" fill="#e8b84b"/><rect x="3" y="4" width="10" height="2" fill="#c48b1c"/><rect x="2" y="6" width="12" height="1" fill="#c48b1c"/><rect x="4" y="7" width="8" height="6" fill="#f4efe3"/><rect x="7" y="9" width="2" height="4" fill="#6e452a"/></symbol><symbol id="px-nav-book" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="2" y="3" width="12" height="10" fill="#6e452a"/><rect x="3" y="4" width="4" height="8" fill="#f4efe3"/><rect x="9" y="4" width="4" height="8" fill="#f4efe3"/><rect x="7" y="4" width="2" height="8" fill="#c48b1c"/><rect x="4" y="6" width="2" height="1" fill="#8a5a3b"/><rect x="10" y="6" width="2" height="1" fill="#8a5a3b"/><rect x="4" y="8" width="2" height="1" fill="#8a5a3b"/><rect x="10" y="8" width="2" height="1" fill="#8a5a3b"/></symbol><symbol id="px-nav-tool" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="2" y="2" width="11" height="1" fill="#3d372e"/><rect x="2" y="3" width="1" height="1" fill="#3d372e"/><rect x="3" y="3" width="9" height="1" fill="#d9d2c3"/><rect x="12" y="3" width="1" height="1" fill="#3d372e"/><rect x="2" y="4" width="1" height="1" fill="#3d372e"/><rect x="3" y="4" width="9" height="1" fill="#a39a8a"/><rect x="12" y="4" width="1" height="1" fill="#3d372e"/><rect x="2" y="5" width="1" height="1" fill="#3d372e"/><rect x="3" y="5" width="9" height="1" fill="#7c7364"/><rect x="12" y="5" width="1" height="1" fill="#3d372e"/><rect x="2" y="6" width="5" height="1" fill="#3d372e"/><rect x="7" y="6" width="2" height="1" fill="#c48b1c"/><rect x="9" y="6" width="4" height="1" fill="#3d372e"/><rect x="6" y="7" width="1" height="1" fill="#3d372e"/><rect x="7" y="7" width="2" height="1" fill="#c48b1c"/><rect x="9" y="7" width="1" height="1" fill="#3d372e"/><rect x="6" y="8" width="1" height="1" fill="#3d372e"/><rect x="7" y="8" width="1" height="1" fill="#c48b1c"/><rect x="8" y="8" width="1" height="1" fill="#8a5e08"/><rect x="9" y="8" width="1" height="1" fill="#3d372e"/><rect x="6" y="9" width="1" height="1" fill="#3d372e"/><rect x="7" y="9" width="1" height="1" fill="#c48b1c"/><rect x="8" y="9" width="1" height="1" fill="#8a5e08"/><rect x="9" y="9" width="1" height="1" fill="#3d372e"/><rect x="6" y="10" width="1" height="1" fill="#3d372e"/><rect x="7" y="10" width="1" height="1" fill="#c48b1c"/><rect x="8" y="10" width="1" height="1" fill="#8a5e08"/><rect x="9" y="10" width="1" height="1" fill="#3d372e"/><rect x="6" y="11" width="1" height="1" fill="#3d372e"/><rect x="7" y="11" width="1" height="1" fill="#c48b1c"/><rect x="8" y="11" width="1" height="1" fill="#8a5e08"/><rect x="9" y="11" width="1" height="1" fill="#3d372e"/><rect x="6" y="12" width="1" height="1" fill="#3d372e"/><rect x="7" y="12" width="1" height="1" fill="#c48b1c"/><rect x="8" y="12" width="1" height="1" fill="#8a5e08"/><rect x="9" y="12" width="1" height="1" fill="#3d372e"/><rect x="6" y="13" width="1" height="1" fill="#3d372e"/><rect x="7" y="13" width="2" height="1" fill="#c48b1c"/><rect x="9" y="13" width="1" height="1" fill="#3d372e"/><rect x="6" y="14" width="4" height="1" fill="#3d372e"/></symbol><symbol id="px-eye" viewBox="0 0 16 16" shape-rendering="crispEdges"><rect x="1" y="1" width="2" height="1" fill="#e8b84b"/><rect x="1" y="2" width="3" height="1" fill="#e8b84b"/><rect x="2" y="3" width="3" height="1" fill="#e8b84b"/><rect x="6" y="3" width="5" height="1" fill="#f4efe3"/><rect x="3" y="4" width="3" height="1" fill="#e8b84b"/><rect x="6" y="4" width="7" height="1" fill="#f4efe3"/><rect x="2" y="5" width="2" height="1" fill="#f4efe3"/><rect x="4" y="5" width="3" height="1" fill="#e8b84b"/><rect x="7" y="5" width="7" height="1" fill="#f4efe3"/><rect x="1" y="6" width="4" height="1" fill="#f4efe3"/><rect x="5" y="6" width="3" height="1" fill="#e8b84b"/><rect x="8" y="6" width="2" height="1" fill="#2b6385"/><rect x="10" y="6" width="5" height="1" fill="#f4efe3"/><rect x="0" y="7" width="5" height="1" fill="#f4efe3"/><rect x="5" y="7" width="1" height="1" fill="#2b6385"/><rect x="6" y="7" width="3" height="1" fill="#e8b84b"/><rect x="9" y="7" width="1" height="1" fill="#14261b"/><rect x="10" y="7" width="1" height="1" fill="#2b6385"/><rect x="11" y="7" width="5" height="1" fill="#f4efe3"/><rect x="1" y="8" width="4" height="1" fill="#f4efe3"/><rect x="5" y="8" width="2" height="1" fill="#2b6385"/><rect x="7" y="8" width="3" height="1" fill="#e8b84b"/><rect x="10" y="8" width="1" height="1" fill="#2b6385"/><rect x="11" y="8" width="4" height="1" fill="#f4efe3"/><rect x="2" y="9" width="4" height="1" fill="#f4efe3"/><rect x="6" y="9" width="2" height="1" fill="#2b6385"/><rect x="8" y="9" width="3" height="1" fill="#e8b84b"/><rect x="11" y="9" width="3" height="1" fill="#f4efe3"/><rect x="3" y="10" width="6" height="1" fill="#f4efe3"/><rect x="9" y="10" width="3" height="1" fill="#e8b84b"/><rect x="12" y="10" width="1" height="1" fill="#f4efe3"/><rect x="5" y="11" width="5" height="1" fill="#f4efe3"/><rect x="10" y="11" width="3" height="1" fill="#e8b84b"/><rect x="11" y="12" width="3" height="1" fill="#e8b84b"/><rect x="12" y="13" width="2" height="1" fill="#e8b84b"/></symbol></svg>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 27.5 6.5v8.6c0 7-4.7 12.1-11.5 14.4C9.2 27.2 4.5 22.1 4.5 15.1V6.5Z" fill="#f4efe3" stroke="#c48b1c" stroke-width="2"/><path d="M16 23.5V14" stroke="#6e452a" stroke-width="2.4" stroke-linecap="round"/><path d="M16 15c0-4.4 3-7.4 7.6-7.4 0 4.8-3 7.8-7.6 7.4z" fill="#2e6b42"/><path d="M16 18c0-3.6-2.6-6.2-6.6-6.2 0 4 2.6 6.4 6.6 6.2z" fill="#5d9468"/></svg><span>DQM4 はじめてガイド<small>個人攻略メモ（非公式）</small></span></a>
+    <nav class="global-nav" aria-label="メインメニュー"><ul><li class="nav-home"><a href="index.html">トップ</a></li><li><a href="hajimeru-mae.html">買う前に</a></li><li><a href="haigou.html" aria-current="page">配合</a></li><li><a href="scout.html">スカウト</a></li><li><a href="battle.html">バトル</a></li><li><a href="tools.html">ツール</a></li></ul></nav>
+    <button type="button" class="spoiler-pill" id="spoiler-pill" data-open-spoiler aria-haspopup="dialog">
+      <span class="sp-dot" aria-hidden="true"></span><span id="spoiler-pill-text">ネタバレ：オフ</span>
+    </button>
+  </div>
+</header>
+<div id="spoiler-banner" class="spoiler-banner" hidden></div>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="index.html">トップ</a></li><li>配合のやり方と基本</li></ol></nav>
+<article class="article">
+<p class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-egg"/></svg>育成</p>
+<h1>配合のやり方と基本</h1>
+<p class="subtitle">プラス値・特殊配合・四体配合まで</p>
+<p class="meta">最終更新：<time datetime="2026-12-04">2026年12月4日</time></p>
+
+<p class="lead">モンスターズでいちばんおもしろくて、いちばんややこしいのが「配合」です。2体をかけ合わせて新しい仲間を生むしくみですが、慣れないうちは「せっかく育てた子がいなくなるの？」と戸惑いますよね。最低限おさえておきたいルールから順番に書いていきます。</p>
+
+<nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#kiso">モンスターの分け方</a></li><li><a href="#yarikata">配合のやり方と条件</a></li><li><a href="#kouho">生まれるモンスターの決まり方</a></li><li><a href="#plus">プラス値</a></li><li><a href="#skill">スキルの引き継ぎ</a></li><li><a href="#check">配合の前にチェック</a></li></ol></nav><div class="ad-slot" data-ad="article-top"></div>
+
+<h2 id="kiso">モンスターの分け方</h2>
+<p>配合の話の前に、モンスターの「分け方」を知っておくと、あとの説明が入ってきやすくなります。今作に出てくるモンスターは500種族以上です。</p>
+<div class="table-scroll"><table>
+<thead><tr><th>分け方</th><th>中身</th></tr></thead>
+<tbody>
+<tr><th>系統</th><td>スライム系・ドラゴン系など、全部で8系統。配合で生まれる子の候補に関わる</td></tr>
+<tr><th>ランク</th><td>いちばん下のGから、最高のXまでの9段階。上のランクほど基本的に強い</td></tr>
+<tr><th>サイズ</th><td>SとLの2種類。LはS2体ぶんの枠を使うかわりに、特性が多く、1ターンに何回も動けるものが多い</td></tr>
+<tr><th>性格</th><td>同じ種族でも、能力の上限や育つ速さが少しずつ違う。アイテムで変えられる</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="yarikata">配合のやり方と条件</h2>
+<ul>
+<li>配合に使えるのは、<strong class="mark">レベル10以上</strong>のモンスター</li>
+<li>2体を選んでかけ合わせると、新しいモンスターが1体生まれる</li>
+<li>フィールドの「生命樹」を聖鳥のじょうろで元気にすると、その場所でも配合やモンスターの回復ができる</li>
+</ul>
+<p>体験版の範囲だと、闘技場まで進めて体験版をクリアした直後に、配合ができるようになるようです。</p>
+
+<div class="box caution"><span class="box-title">親はいなくなります</span>
+<p>配合に使った親2体は、そのままいなくなります。愛着のある子や、いまパーティの主力になっている子をうっかり使うと、次の戦闘で急に苦しくなることも。迷ったら、同じ種族をもう1体スカウトしてから配合すると安心です。</p></div>
+
+<h2 id="kouho">生まれるモンスターの決まり方</h2>
+<ul class="haigou-flow">
+<li><span class="hf-formula" aria-hidden="true"><svg class="px"><use href="#px-sprout"/></svg>×<svg class="px"><use href="#px-sprout"/></svg>→<svg class="px"><use href="#px-egg"/></svg></span><span class="hf-text"><strong>ふつうの配合</strong>：親と同じ系統の子が候補に出る</span></li>
+<li><span class="hf-formula" aria-hidden="true"><svg class="px"><use href="#px-sprout"/></svg>×<svg class="px"><use href="#px-sprout"/></svg>→<svg class="px"><use href="#px-sparkle"/></svg></span><span class="hf-text"><strong>特殊配合</strong>：決まった組み合わせで、意外な子が生まれる</span></li>
+<li><span class="hf-formula" aria-hidden="true"><svg class="px"><use href="#px-seed"/></svg>×4→<svg class="px"><use href="#px-sprout"/></svg>×2→<svg class="px"><use href="#px-crown"/></svg></span><span class="hf-text"><strong>四体配合</strong>：祖父母4体の組み合わせで決まる</span></li>
+</ul>
+
+<h3 id="tsujou" class="with-px"><svg class="px" aria-hidden="true"><use href="#px-egg"/></svg>ふつうの配合</h3>
+<p>基本は、<strong class="mark">親と同じ系統のモンスター</strong>が生まれる候補になります。スライム系どうしを配合すれば、スライム系の中から候補が出てくる、という感じです。</p>
+
+<h3 id="tokushu" class="with-px"><svg class="px" aria-hidden="true"><use href="#px-sparkle"/></svg>特殊配合</h3>
+<p>決まった組み合わせで配合すると、ふつうとは違う意外なモンスターが生まれることがあります。これが特殊配合で、候補の中ではキラキラしたマークが目印です。</p>
+<p>ファミ通の記事で紹介された例だと、<strong>きりかぶおばけ</strong>と<strong>タマゴロン</strong>から、<strong>どんぐりベビー</strong>が生まれます。</p>
+
+<h3 id="yontai" class="with-px"><svg class="px" aria-hidden="true"><use href="#px-crown"/></svg>四体配合</h3>
+<p>両親ではなく、その親にあたる「祖父母」4体の組み合わせで決まるのが四体配合です。</p>
+<p>同じ記事の例だと、片方の親が<strong>ようがんまじん×ひょうがまじん</strong>から、もう片方の親が<strong>ゴーレム×シーゴーレム</strong>から生まれていれば、<strong class="mark">両親の種族が何であっても</strong>ゴールデンゴーレムが生まれます。</p>
+<div class="box note"><span class="box-title">四体配合は3段階</span>
+<p>「親を作るための配合」を2回して、最後にその2体を配合する、という流れです。狙うモンスターがあるなら、祖父母にあたる4体を先にそろえておくと迷いません。</p></div>
+<p>どこまで進んだかわからなくならないように、<a href="planner.html">四体配合プランナー</a>で家系図を作っておくのがおすすめ。できたところにチェックしていくと、次にやることを出してくれます。</p>
+<p class="btn-row"><a class="btn" href="planner.html#mode=four&amp;name=ゴールデンゴーレムを作る（例）&amp;gA1=ようがんまじん&amp;gA2=ひょうがまじん&amp;gB1=ゴーレム&amp;gB2=シーゴーレム&amp;child=ゴールデンゴーレム&amp;memo=ファミ通で紹介された四体配合の例。両親の種族は何でもいい。"><svg class="px" aria-hidden="true"><use href="#px-crown"/></svg>この例をプランナーに入れる</a></p>
+
+<div class="ad-slot" data-ad="article-mid"></div>
+<h2 id="plus" class="with-px"><svg class="px" aria-hidden="true"><use href="#px-plus"/></svg>プラス値</h2>
+<p>プラス値は、配合をくり返すほど増えていく数字です。</p>
+<ul>
+<li>プラス値が大きいほど、ステータスにボーナスがつく</li>
+<li>親のプラス値が大きいと、候補にプラスのマークがついたモンスターが出て、<strong class="mark">親よりランクが高い子</strong>が生まれることがある</li>
+</ul>
+<p>Gランクのどろにんぎょうと、Eランクのかくとうパンサーから、Dランクのいどまじんが生まれた例も紹介されています。一気に上のランクに届くこともあるので、「とりあえず配合を重ねて強くする」のにもちゃんと意味があります。</p>
+
+<h2 id="skill" class="with-px"><svg class="px" aria-hidden="true"><use href="#px-scroll"/></svg>スキルの引き継ぎ</h2>
+<ul>
+<li>モンスター1体が持てるスキルは<strong>最大3種類</strong></li>
+<li>レベルアップでもらえるスキルポイントを振ると、特技や能力アップを覚える</li>
+<li>ポイントを最後まで振ると、もっと強いスキルに進化するものもある</li>
+<li>配合で生まれる子は、<strong class="mark">親のスキルを引き継げる</strong></li>
+</ul>
+<p>育てたスキルは次の世代に持っていけるので、育成がムダになりません。残したいスキルがあるときは、配合の画面で選び忘れないように。</p>
+
+<h2 id="check">配合の前にチェック</h2>
+<div class="box point"><span class="box-title">押す前の3つ</span>
+<ul>
+<li>親の2体はいなくなる → 残したい子は使わない</li>
+<li>候補は1つとは限らない → 生まれるモンスターとスキルを見比べてから決める</li>
+<li>キラキラやプラスのマーク → 特殊配合やランクアップのチャンス</li>
+</ul></div>
+<!-- TODO(運営者)：自分で試した配合の組み合わせを、表にして追加していく（このサイトのいちばんの強みになる） -->
+
+<section class="sources">
+<h2 id="sources">参考にした情報</h2>
+<p>この記事は、発売前に出ていた公式発表とゲームメディアの記事をもとに書いています。配合の組み合わせ（配合表）は、自分で確かめたものから足していきます。</p>
+<ul>
+<li><a href="https://www.dragonquest.jp/monsters4/" rel="noopener" target="_blank">ドラゴンクエストモンスターズ4 公式サイト</a></li>
+<li><a href="https://www.famitsu.com/article/202607/81987" rel="noopener" target="_blank">ファミ通.com：バトルと配合の詳細を公開（2026年7月）</a></li>
+<li><a href="https://www.4gamer.net/games/010/G101055/20260610066/" rel="noopener" target="_blank">4Gamer.net：ストーリーや育成システムの詳細が公開（2026年6月）</a></li>
+<li><a href="https://saiganak.com/ja/news/dragonquest-monsters4-update-official-website-aug2026/" rel="noopener" target="_blank">公式サイト更新情報のまとめ：生命樹と聖鳥のじょうろ（2026年8月）</a></li>
+<li><a href="https://gamewith.jp/monsters4/563427" rel="noopener" target="_blank">GameWith：体験版の攻略（配合の解放タイミング）</a></li>
+</ul>
+</section>
+
+</article>
+<div class="ad-slot" data-ad="article-bottom"></div>
+<section class="related"><h2>ほかの記事</h2><ul class="post-list"><li><a class="post" href="hajimeru-mae.html"><svg class="ico" aria-hidden="true"><use href="#i-box"/></svg><span><span class="post-title">どれを買う？エディションの違いと特典</span><span class="post-desc">通常版・マスターズ版・超マスターズ版の違い、追加DLCの中身、早期購入特典、体験版からの引き継ぎ。</span></span></a></li><li><a class="post" href="shujinko.html"><svg class="ico" aria-hidden="true"><use href="#i-sign"/></svg><span><span class="post-title">主人公はビアンカとフローラ、どっちがいい？</span><span class="post-desc">仲間になりやすい系統と、マスターのオーラの違い。迷ったときの選び方も。</span></span></a></li><li><a class="post" href="scout.html"><svg class="ico" aria-hidden="true"><use href="#i-friend"/></svg><span><span class="post-title">モンスターを仲間にする方法</span><span class="post-desc">スカウトアタック、起き上がり、新しいフィールドスカウト、スカウトパーク。</span></span></a></li><li><a class="post" href="battle.html"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg><span><span class="post-title">バトルの基本と共闘バトル</span><span class="post-desc">パーティの組み方、めいれいとさくせん、マスターのオーラ、巨大モンスターとの共闘バトル。</span></span></a></li></ul></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <ul class="footer-links">
+      <li><a href="index.html">トップ</a></li>
+      <li><a href="tools.html">便利ツール</a></li>
+      <li><a href="about.html">運営者情報</a></li>
+      <li><a href="privacy.html">プライバシーポリシー・免責事項</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <p>個人で運営している非公式のファンサイトです。『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』に関する著作権・商標権は、株式会社スクウェア・エニックスをはじめとする各権利者に帰属します。</p>
+    <p>&copy; 2026 DQM4 はじめてガイド</p>
+  </div>
+</footer>
+<nav class="bottom-nav" aria-label="スマホ用メニュー">
+  <a href="index.html" class="bn-item"><svg class="px" aria-hidden="true"><use href="#px-nav-home"/></svg><span>トップ</span></a>
+  <a href="index.html#guide-menu" class="bn-item"><svg class="px" aria-hidden="true"><use href="#px-nav-book"/></svg><span>攻略</span></a>
+  <a href="tools.html" class="bn-item"><svg class="px" aria-hidden="true"><use href="#px-nav-tool"/></svg><span>ツール</span></a>
+  <button type="button" class="bn-item" id="bn-spoiler" data-open-spoiler aria-haspopup="dialog"><svg class="px" aria-hidden="true"><use href="#px-eye"/></svg><span id="bn-spoiler-text">ネタバレ</span></button>
+</nav>
+</body>
+</html>

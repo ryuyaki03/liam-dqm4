@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /_template.html
+
+Sitemap: https://liam-dqm4.com/sitemap.xml
